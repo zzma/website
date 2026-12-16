@@ -8,6 +8,15 @@ preprints:
         - name: "bib"
           url:  "/papers/dns_filename_confusion.bib"
 
+
+journals:
+    - title:   "CAFuzz: Specification-Guided Conformance Testing of Certificate Authorities"
+      author:  'Akshith Gunasekaran, Max Chase, <span style="text-decoration: underline">Zane Ma</span>, Rakesh Bobba, Manish Motwani'
+      conference: "IEEE Transactions on Software Engineering"
+      url:     ""
+      year:    "2026"
+
+
 pubs:
     - title:   "Closing Enterprise Network Visibility Gaps Using LLM-Assisted IP Traffic Attribution"
       author:  'Kevin Sam Tharayil, Evangelos Froudakis, <span style="text-decoration: underline">Zane Ma</span>, Angelos Keromytis'
