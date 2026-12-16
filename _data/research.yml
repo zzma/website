@@ -12,7 +12,7 @@ pubs:
     - title:   "Closing Enterprise Network Visibility Gaps Using LLM-Assisted IP Traffic Attribution"
       author:  'Kevin Sam Tharayil, Evangelos Froudakis, <span style="text-decoration: underline">Zane Ma</span>, Angelos Keromytis'
       conference: "International Conference on Risks and Security of Internet and Systems (CRiSIS)"
-      url:     ""
+      url:     "/papers/crisis26_llm_ip_labeling.pdf"
       year:    "2026"
 
     - title:   "Vulnerability Trends across Open-Source AI-Attributed Code"
@@ -45,7 +45,7 @@ pubs:
     - title:   "DNS Trap: Unveiling Reactive DNS Monitoring via Stimulated Network Emissions"
       author:  'Aaron Faulkenberry, Athanasios Avgetidis, Omar Alrawi, <span style="text-decoration: underline">Zane Ma</span>, Roberto Perdisci, Manos Antonakakis'
       conference: "IEEE European Symposium on Security and Privacy (Euro S&P)"
-      url:     ""
+      url:     "/papers/eurosp26_dns_trap.pdf"
       year:    "2026"
       media:
         - name: "bib"
